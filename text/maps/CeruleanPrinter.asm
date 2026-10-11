@@ -1,25 +1,21 @@
 _CeruleanPrinterText::
-	text "Salut!"
-	line "Je suis"
-	cont "l'Imprimeur!"
+	text "Hi!"
+	line "I'm the Printer!"
 
-	para "Sers-toi de ma"
-	line "machine au fond"
-	cont "de la pièce pour"
-	cont "crâner devant"
-	cont "les copains!"
+	para "Use my printing"
+	line "machine in the"
+	cont "back of the room"
+	cont "and brag to your"
+	cont "friends!"
 
 	para "TODO Mission"
 	line "Appareil Photo"
 	done
 
 _CeruleanPrinterSign_Sheves::
-	text "Des étagères"
-	line "pleines de"
-	cont "cartouches"
-	cont "d'encre"
-	cont "d'Hypotrempe"
-	cont "et de papier"
-	cont "d'imprimante"
-	cont "autocollant!"
+	text "It's full of"
+	line "Horsea's ink"
+	cont "cartridges and"
+	cont "self-adhesive"
+	cont "printer papers!"
 	done

@@ -304,7 +304,7 @@ IDNoText:
 	db "№", $73, "/", $4e
 
 OTText:
-	db   "Do/"
+	db   "OT/"
 	next "@"
 
 StatusText:
@@ -514,11 +514,11 @@ PrintStat:
 	ret
 
 StatsText:
-	db   "Atq"
-	next "Déf"
-	next "Vit"
-	next "Atq.Sp"
-	next "Déf.Sp@"
+	db   "Atk"
+	next "Def"
+	next "Spd"
+	next "Sp.Atk"
+	next "Sp.Def@"
 
 StatusScreen2:
 	ld a, [hTilesetType]
@@ -684,8 +684,8 @@ CalcExpToLevelUp:
 	ret
 
 StatusScreenExpText:
-	db   "Pts exp."
-	next "Proch.niv.@"
+	db   "Exp. pts"
+	next "Level up@"
 
 StatusScreen_ClearName:
 	ld bc, 10
