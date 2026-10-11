@@ -1,37 +1,37 @@
 <img width="480" height="480" alt="Version Violette" src="https://github.com/user-attachments/assets/7c973d0f-55a9-4af4-b191-e554f6870ff4" />
 
 # Pokémon Version Violette GBC
-Revivez vos souvenirs en redécouvrant la première génération avec cette version exclusivement française et remasterisée sur GameBoy Color ! 
+Relive your memories by rediscovering the first Generation with this new version, remastered for GameBoy Color and now available in English!
 
-Cette version restaure de nombreux contenus qui n'ont jamais atteint le public occidental ou qui ont été coupés par manque de temps ou d'espace. Certains viennent de la démo du Space World 97 (prémices de ce qu'allait être Or et Argent), c'est donc du contenu officiel jamais utilisé auparavant !
+This version restores a lot of content that never reached Western players or was cut due to time or space constraints. Some of it comes from the Space World 1997 demo (an early glimpse of what would eventually become Gold and Silver), making it official content that has never been used before!
 
-- 166 Pokémons à capturer sans triche ! 
-- Tous les Pokémons sont disponibles sans échange
-- Ajout des rumeurs de récré les plus connus de l'époque autour du jeu
-- Nombreux contenus après le Conseil des 4
-- Refonte de l'IA et de la progression
-- Refonte des capacités et types sur la base de la 2ème génération
-- De nombreuses qualités de vie (sprint, 2ème sac, CS temporaires, changement de boîte PC à distance, 60 fps, etc)
-- Nombreux modes de jeu activables (Nuzzlocke, Level Cap, Randomizer)
-- Et bien d'autres ! 
+- 166 Pokémon catchable without cheating!
+- All Pokémon are available without trading
+- Adds some of the most popular playground rumors of the time
+- Plenty of post-game content
+- Reworked AI and game progression
+- Reworked moves and types based on Generation 2
+- Numerous quality of life features (running shoes, second bag, temporary HMs, remote PC, 60 FPS, etc.)
+- Several optional game modes (Nuzlocke, Level Cap, Randomizer)
+- And much more!
 
-Pour plus d'info, consultez le wiki dédié : https://github.com/DaftHunk/pokemon_version_violette/wiki
+For more information, visit the dedicated wiki: https://github.com/DaftHunk/pokemon_version_violette/wiki
 
-***/!\ Terminée à 100% ! Par contre, pensez à créer des saves-states dans votre émulateur régulièrement au cas où, la rom à beaucoup été testée mais vaut mieux éviter les mauvaises surprises***
+**The game is 100% complete!** However, remember to make save states in your emulator regularly, just in case. The ROM has been extensively tested but better be safe than sorry.
 
-# Credits et remerciements 
+# Credits and Thanks
 - A huge thanks for the whole romhack community, open source rules and should be a norm !
-- Ce projet est open-source, vous pouvez vous servir du contenu de ce projet comme bon vous semble, n'oubliez pas de créditer les auteurs originaux ;)
-- [Pokémon Bleu Abysse](https://www.romstation.fr/games/gb/pokemon-bleu-abysse-r88400/) pour m'avoir donné envie de faire ma propre romhack
-- [Pokered](https://github.com/pret/pokered) sans qui rien de tout ça ne serait possible
-- [Shin Pokered](https://github.com/jojobear13/shinpokered) pour la base du hack et la qualité de sa romhack
-- [Yellow Legacy](https://github.com/cRz-Shadows/Pokemon_Yellow_Legacy) qui m'a pas mal inspiré sur le nivelement et la progression du jeu et pour ces fantastiques miniatures du menu
-- [pureRGB](https://github.com/Vortyne/pureRGB) pour ses magnifiques tuiles de la centrale, du volcan, certains backsprites améliorés, le pc portable et le capadex !
-- [pokered-gbc-plus-fr](https://github.com/Engezerstorung/pokered-gbc-plus-fr) pour ses fantastiques sprites de pokémons dans le monde
-- [tournepivoine](https://github.com/tournepivoine/shinpokered-fr) pour sa traduction qui m'a beaucoup fait gagner de temps
-- [Red++](https://github.com/JustRegularLuna/rpp-backup/) pour les sprites de Pokéball, Pokédex et Carte
-- [Polished Crystal](https://github.com/Rangi42/polishedcrystal) pour certains sprites de génération 2
-- [The Cryptodex](https://lostpokedex.weebly.com/) et [Pokémon Red and Blue/Unseen Graphics](https://tcrf.net/Pok%C3%A9mon_Red_and_Blue/Unseen_Graphics) pour leur magnifique travail de préservation des contenus coupés
+- This project is open source. Feel free to use its contents as you wish, but remember to credit the original authors ;)
+- [Pokémon Bleu Abysse](https://www.romstation.fr/games/gb/pokemon-bleu-abysse-r88400/) for inspiring me to create my own romhack
+- [Pokered](https://github.com/pret/pokered), without which none of this would have been possible
+- [Shin Pokered](https://github.com/jojobear13/shinpokered) for the hack's base and the quality of its romhack
+- [Yellow Legacy](https://github.com/cRz-Shadows/Pokemon_Yellow_Legacy) for inspiring many aspects of the game's level design and progression, and for its fantastic menu icons
+- [pureRGB](https://github.com/Vortyne/pureRGB) for its beautiful Power Plant and Volcano tiles, some improved back sprites, the remote pc, and the Movedex!
+- [pokered-gbc-plus-fr](https://github.com/Engezerstorung/pokered-gbc-plus-fr) for its fantastic overworld Pokémon sprites
+- [tournepivoine](https://github.com/tournepivoine/shinpokered-fr) for a translation that saved me a great deal of time
+- [Red++](https://github.com/JustRegularLuna/rpp-backup/) for the Poké Ball, Pokédex, and Map sprites
+- [Polished Crystal](https://github.com/Rangi42/polishedcrystal) for some Generation 2 sprites
+- [The Cryptodex](https://lostpokedex.weebly.com/) and [Pokémon Red and Blue/Unseen Graphics](https://tcrf.net/Pok%C3%A9mon_Red_and_Blue/Unseen_Graphics) for their fantastic work at preserving cut content
 - Alolan Marowak - Dave.K
 - Nurse Joy Battle Sprite - ZuperZACH
 - Officer Jenny Battle Sprite - Karlos
@@ -94,5 +94,5 @@ The Shin Pokemon team does not believe in granting formal permissions or licence
 - Not giving proper credit or giving ambiguous/low-information credit
 - Copying original code and putting it into a closed-source project
 - Selling original code in any form for money, barter, favors, or putting it behind a paywall
-  
+
 The team is not interested in playing Internet Police. This is all done for free as a hobby and for stress-relief. Be cool.

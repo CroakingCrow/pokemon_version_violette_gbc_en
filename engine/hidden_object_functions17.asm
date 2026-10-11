@@ -257,10 +257,10 @@ LinkCableHelpText2:
 	db "@"
 
 HowToLinkText:
-	db   "Câble Link"
-	next "Colisée"
-	next "Centre Troc"
-	next "Ne plus lire@"
+	db   "How to link"
+	next "Colosseum"
+	next "Trade Center"
+	next "Stop reading@"
 
 LinkCableInfoTexts:
 	dw LinkCableInfoText1
@@ -374,14 +374,14 @@ ViridianSchoolBlackboardText2:
 	db "@"
 
 StatusAilmentText1:
-	db   " Som"
+	db   " Slp"
 	next " Psn"
 	next " Par@"
 
 StatusAilmentText2:
-	db   " Brû"
-	next " Gel"
-	next " Ret@"
+	db   " Brn"
+	next " Frz"
+	next " Quit@"
 
 ViridianBlackboardStatusPointers:
 	dw ViridianBlackboardSleepText
