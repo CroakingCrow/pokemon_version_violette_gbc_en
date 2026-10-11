@@ -31,7 +31,7 @@ CeladonMansionRoofHouseSign_Photo:
 	callba RestoreAfterPhoto
 	jp TextScriptEnd
 .caption
-	text "Evoli et sa"
-	line "Mimi-Queue"
+	text "Eevee and its"
+	line "Tail Wag"
 	prompt
 	db "@"

@@ -1,23 +1,23 @@
 _CeruleanMelanieHouseText_Melanie::
-	text "Bonjour, je suis"
-	line "Mélanie, je"
-	cont "m'occupe des"
-	cont "#mon malades."
+	text "Hi, I'm Melanie."
+	text "I take care of"
+	line "injured #mon."
 
-	para "J'ai soigné ce"
-	line "Bulbizarre."
+	para "I nursed this"
+	line "Bulbasaur back to"
+	cont "health."
 
-	para "Regarde comme"
-	line "il est content!"
+	para "Look how happy it"
+	line "is now!"
 	done
 
 _CeruleanMelanieHouseText_Bulbasaur::
-	text "Bulbizarre: BUL!"
-	line "BIZZZAAARRR!"
+	text "Bulbasaur: Bubba!"
+	line "Zoar!"
 	prompt
 
 _CeruleanMelanieHouseText_Oddish::
-	text "Mystherbe: Miiis!"
+	text "Oddish: Orddissh!"
 	prompt
 
 _CeruleanMelanieHouseText_Paras::
