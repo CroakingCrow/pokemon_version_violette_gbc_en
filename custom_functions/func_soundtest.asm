@@ -8,7 +8,7 @@ DisplaySoundTestMenu:
 	ld [hJoy7], a
 	
 ;place the static strings for the screen
-	coord hl, 4, 1
+	coord hl, 2, 1
 	ld de, SoundTitleText
 	call PlaceString
 
@@ -318,7 +318,7 @@ DisplaySoundTestMenu:
 	ret
 	
 SoundTitleText:
-	db $E4, " Baladeur ", $E4, "@"
+	db $E4, " Music Player ", $E4, "@"
 SoundUpText:
 	db $CD, "@"
 SoundDownText:
@@ -328,17 +328,17 @@ SoundLeftText:
 SoundRightText:
 	db $CB, "@"
 SoundPlayText:
-	db $C8, $C9, "Jouer@"
+	db $C8, $C9, "Play@"
 SoundBackNextText:
-	db $C6, $C7, "Retour@"
+	db $C6, $C7, "Cancel@"
 SoundTestTextBlank:
 	db "                 @"
 SoundOverrideText:
-	db  $C0,$C1,$C2, "Persiste:@"
+	db  $C0,$C1,$C2, "Override:@"
 SoundOverrideOnText:
-	db  "Oui@"
+	db  "Yes@"
 SoundOverrideOffText:
-	db  "Non@"
+	db  "No@"
 
 ;sound test categories (same order as the track lists below)
 SoundTestCategoryNames:
@@ -352,10 +352,10 @@ SoundTestCategoryNames:
 NUM_SOUNDTEST_CATEGORIES EQU 7
 ASSERT @ - SoundTestCategoryNames == NUM_SOUNDTEST_CATEGORIES * 2 ; keep in sync when adding a category
 
-.CategoryRougeBleue: db "Rouge/Bleue@"
-.CategoryJaune:      db "   Jaune@"
-.CategoryAlpha:      db "   Beta@"
-.CategoryCristal:    db "  Cristal@"
+.CategoryRougeBleue: db "  Red/Blue@"
+.CategoryJaune:      db "   Yellow@"
+.CategoryAlpha:      db "    Beta@"
+.CategoryCristal:    db "  Crystal@"
 .CategoryTCG:        db "    TCG@"
 .CategoryTCG2:       db "   TCG 2@"
 .CategoryPinball:    db "  Pinball@"
