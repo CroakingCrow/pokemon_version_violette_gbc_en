@@ -25,7 +25,7 @@ FuchsiaCityObject:
 	sign 27,  7, 20 ; FuchsiaCityText_DisplayVoltorb
 	sign 13,  7, 21 ; FuchsiaCityText_DisplayKangaskhan
 	sign 31, 13, 22 ; FuchsiaCityText_DisplaySlowpoke
-	sign 13, 15, 23 ; FuchsiaCityText_DisplayLapras
+	sign 15, 15, 23 ; FuchsiaCityText_DisplayLapras
 	sign  7,  7, 24 ; FuchsiaCityText_DisplayFossile
 
 	db 10 ; objects
@@ -37,7 +37,7 @@ FuchsiaCityObject:
 	object SPRITE_BALL, 25, 6, STAY, NONE, 6 ; person
 	object SPRITE_KANGASKHAN, 12, 6, WALK, 2, 7 ; person
 	object SPRITE_SLOWPOKE, 30, 12, WALK, 2, 8 ; person
-	object SPRITE_LAPRAS, 8, 17, WALK, 0, 9 ; person
+	object SPRITE_LAPRAS, 10, 17, WALK, 0, 9 ; person
 	object SPRITE_OMANYTE, 6, 5, STAY, NONE, 10 ; person
 
 	; warp-to
