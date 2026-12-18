@@ -96,22 +96,22 @@ StartMenuPokemonText:
 	db "#mon@"
 
 StartMenuItemText:
-	db "Objet@"
+	db "Item@"
 
 StartMenuSaveText:
-	db "Sauver@"
+	db "Save@"
 
 StartMenuResetText:
-	db "Quitter@"
+	db "Exit@"
 
 StartMenuMusicPlayerText: ; new
-	db "Lecteur@"
+	db "Music@"
 
 StartMenuOptionText:
 	db "Option@"
 
 StartMenuPortablePCText: ; new
-	db "Bipeur@"
+	db "Pager@"
 
 PrintStartMenuItem:
 	push hl

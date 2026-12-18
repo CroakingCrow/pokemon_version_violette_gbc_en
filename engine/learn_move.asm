@@ -422,10 +422,10 @@ HMCantDeleteText:
 	db "@"
 
 MovedexHintText:
-	db $C9, $CA, $CB, " Ouvrir CapaDex@"
+	db $C9, $CA, $CB, " Open MoveDex@"
 
 PressStartToChooseText:
-	db $CC, $CD, $CE, " Valider@"
+	db $CC, $CD, $CE, " Confirm@"
 
 LearnMoveYesNo:
 	coord hl, 14, 7

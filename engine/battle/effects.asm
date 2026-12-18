@@ -895,13 +895,13 @@ PrintStatText:
 	jp CopyData
 
 StatsTextStrings:
-	db "Atq@"
-	db "Déf@"
-	db "Vit@"
-	db "Atq.Sp@"
-	db "Pré@"
-	db "Esq@"
-	db "Déf.Sp@"
+	db "Atk@"
+	db "Def@"
+	db "Spd@"
+	db "Sp.Atk@"
+	db "Acc@"
+	db "Eva@"
+	db "Sp.Def@"
 
 BideEffect:
 	jpab BideEffect_

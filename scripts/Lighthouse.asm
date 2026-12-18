@@ -74,7 +74,7 @@ LighthouseSign_Photo:
 	callba RestoreAfterPhoto
 	jp TextScriptEnd
 .caption
-	text "Dernier Minidraco"
-	line "du Parc Safari"
+	text "The Safari's"
+	line "last Dratini"
 	prompt
 	db "@"

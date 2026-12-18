@@ -106,10 +106,10 @@ Mansion2FText_Photo:
 	callba RestoreAfterPhoto
 	jp TextScriptEnd
 .caption
-	text "Rapport:"
-	line "10 Juillet."
-	cont "Le #mon fut"
-	cont "baptisé Mew."
+	text "Diary: July 10"
+	line "We christened the"
+	cont "newly discovered"
+	cont "#mon, Mew."
 	prompt
 	db "@"
 

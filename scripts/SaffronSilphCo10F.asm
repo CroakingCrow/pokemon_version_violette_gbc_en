@@ -139,13 +139,15 @@ SilphCo10Text_PorygonPhoto:
 	jp TextScriptEnd
 
 .caption
-	text "Un Porygon fait"
-	line "plein de lumière"
-	cont "sur le moniteur!"
+	text "The monitor is"
+	line "displaying many"
+	cont "flashing lights"
+	cont "coming from a"
+	cont "Porygon!"
 
-	para "Oulah!"
-	line "C'est un coup à"
-	cont "faire une crise"
-	cont "d'épilepsie!"
+	para "Whoa!"
+	line "That's enough to"
+	cont "trigger an epileptic"
+	cont "seizure!"
 	prompt
 	db "@"

@@ -168,7 +168,7 @@ PrintPrizePrice:
 	ret
 
 .CoinString:
-	db "Jetons@"
+	db "Coins@"
 
 LoadCoinsToSubtract:
 	ld a, [wWhichPrize]

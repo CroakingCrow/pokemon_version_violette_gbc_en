@@ -254,9 +254,9 @@ PCChooseQuantity:
 	ret
 
 PlayersPCMenuEntries:
-	db   "Retirer objet"
-	next "Stocker objet"
-	next "Déconnexion@"
+	db   "Withdraw item"
+	next "Deposit item"
+	next "Log off@"
 
 TurnedOnPC2Text:
 	TX_FAR _TurnedOnPC2Text

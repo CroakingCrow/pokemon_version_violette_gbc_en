@@ -88,26 +88,26 @@ charmap "z", $B9
 
 ; French characters
 charmap "é", $BA
-charmap "à", $BB
-charmap "è", $BC
-charmap "ù", $BD
-charmap "ç", $BE
-charmap "Ç", $BF
+charmap "'d", $BB
+charmap "'l", $BC
+charmap "'s", $BD
+charmap "'t", $BE
+charmap "'v", $BF
 ;;;;;;;;;;;;;;;;
 ; $C0
 ; Space left empty
 ; for dynamic characters
 ; $D6
 ;;;;;;;;;;;;;;;;
-charmap "ï", $D7
-charmap "â", $D8
-charmap "ô", $D9
-charmap "û", $DA
-charmap "ê", $DB
-charmap "ä", $DC
-charmap "ö", $DD
-charmap "î", $DE
-charmap "ë", $DF
+;charmap "ï", $D7
+;charmap "â", $D8
+;charmap "ô", $D9
+;charmap "û", $DA
+;charmap "ê", $DB
+;charmap "ä", $DC
+charmap "'r", $DD
+charmap "'m", $DE
+charmap "⇅", $DF
 
 charmap "(", $9A
 charmap ")", $9B

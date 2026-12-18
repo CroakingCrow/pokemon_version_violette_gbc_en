@@ -29,7 +29,7 @@ MtMoonSquareSign_Photo:
 	callba RestoreAfterPhoto
 	jp TextScriptEnd
 .caption
-	text "Météorite pro-"
-	line "venant de la Lune"
+	text "A meteorite from"
+	line "the moon"
 	prompt
 	db "@"
