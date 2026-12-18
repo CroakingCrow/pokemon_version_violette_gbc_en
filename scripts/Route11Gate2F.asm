@@ -68,11 +68,11 @@ Route11GateUpstairsText_Place:
 	callba RestoreAfterPhoto
 	jp TextScriptEnd
 .caption
-	text "Il n'y a qu'un"
-	line "seul chemin pour"
-	cont "aller de Azuria"
-	cont "à Lavanville:"
-	cont "la Grotte Sombre!"
+	text "The only way to"
+	line "get from Cerulean"
+	cont "City to Lavender"
+	cont "is by way of the"
+	cont "Rock Tunnel."
 	prompt
 	db "@"
 

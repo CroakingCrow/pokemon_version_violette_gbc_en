@@ -49,7 +49,7 @@ Route2GateSign_Photo:
 	callba RestoreAfterPhoto
 	jp TextScriptEnd
 .caption
-	text "Pikachu sauvage,"
-	line "Forêt de Jade"
+	text "A wild Pikachu in"
+	line "Viridian Forest"
 	prompt
 	db "@"

@@ -85,9 +85,10 @@ Route22GateUpstairsText_Place:
 	callba RestoreAfterPhoto
 	jp TextScriptEnd
 .caption
-	text "La mythique Route"
-	line "Victoire s'étend"
-	cont "devant vos yeux!"
+	text "The legendary"
+	line "Victory Road"
+	cont "unfolds before"
+	cont "your eyes!"
 	prompt
 	db "@"
 

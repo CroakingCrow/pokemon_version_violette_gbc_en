@@ -33,7 +33,7 @@ VermilionPidgeyHouseSign_Photo:
 	callba RestoreAfterPhoto
 	jp TextScriptEnd
 .caption
-	text "Roucoul délivrant"
-	line "une lettre"
+	text "Pidgey delivering"
+	line "a letter"
 	prompt
 	db "@"

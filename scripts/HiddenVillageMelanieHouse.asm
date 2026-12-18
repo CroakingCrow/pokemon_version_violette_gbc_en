@@ -43,7 +43,7 @@ HiddenVillageMelanieHouseSign_Photo:
 	callba RestoreAfterPhoto
 	jp TextScriptEnd
 .caption
-	text "Le bon Bulbi à"
-	line "sa mémère!"
+	text "Mommy's sweet"
+	line "little Bulba!"
 	prompt
 	db "@"

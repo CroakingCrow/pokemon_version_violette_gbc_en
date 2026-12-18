@@ -1,29 +1,27 @@
 _HiddenVillageMelanieHouseText_Melanie::
-	text "Bonjour, je suis"
-	line "Mélanie, je"
-	cont "m'occupe des"
-	cont "#mon blessés."
+	text "Hi, I'm Melanie."
+	text "I take care of"
+	line "injured #mon."
 
-	para "Tu es bienvenue"
-	line "dans ce havre de"
-	cont "de paix tant que"
-	cont "tu n'essaies pas"
-	cont "de les capturer."
+	para "You are welcome"
+	line "in this peaceful"
+	cont "haven as long as"
+	cont "you do not try to"
+	cont "catch them."
 
-	para "Les #mon que tu"
-	line "vois en ces lieux"
-	cont "sont sauvages et"
-	cont "viennent pour se"
-	cont "ressourcer avant"
-	cont "de repartir."
+	para "The #mon you"
+	line "see around here"
+	cont "are wild, they"
+	cont "come to rest a"
+	cont "while and leave."
 	done
 
 _HiddenVillageMelanieHouseText_Staryu::
-	text "Stari: AAAAAHHH!"
+	text "Staryu: AAAAAHHH!"
 	prompt
 
 _HiddenVillageMelanieHouseText_Oddish::
-	text "Mystherbe: Miiis!"
+	text "Oddish: Orddissh!"
 	prompt
 
 _HiddenVillageMelanieHouseText_Paras::

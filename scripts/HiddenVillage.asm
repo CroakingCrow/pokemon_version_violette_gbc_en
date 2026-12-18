@@ -17,13 +17,13 @@ HiddenVillageText_Bulbasaur:
 	jp TextScriptEnd
 
 .bulbasaurText
-	text "Bulbizarre: BUL!"
-	line "BIZZZAAARRR!"
+	text "Bulbasaur: Bubba!"
+	line "Zoar!"
 
-	para "Il n'a pas l'air"
-	line "sauvage et semble"
-	cont "protéger son"
-	cont "territoire."
+	para "It doesn't look"
+	line "wild but seems to"
+	cont "protect its"
+	cont "territory."
 	prompt
 	db "@"
 
@@ -33,9 +33,8 @@ HiddenVillageSign:
 	call PrintText
 	jp TextScriptEnd
 .signText
-	text "Village caché"
-	line "NE PAS CAPTURER"
-	cont "LES POKEMON"
-	cont "BLESSES"
+	text "Hidden Village"
+	line "DO NOT CATCH"
+	cont "INJURED #MON"
 	done
 	db "@"

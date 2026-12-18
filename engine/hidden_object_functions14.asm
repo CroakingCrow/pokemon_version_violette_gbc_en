@@ -78,8 +78,8 @@ EnemiesOnEverySideText:
 	callba RestoreAfterPhoto
 	jp TextScriptEnd
 .caption
-	text "La victoire..."
-	line "C'est bien!"
+	text "Winning..."
+	line "is good!"
 	prompt
 	db "@"
 
@@ -97,8 +97,8 @@ WhatGoesAroundComesAroundText:
 	callba RestoreAfterPhoto
 	jp TextScriptEnd
 .caption
-	text "La défaite..."
-	line "C'est mal!"
+	text "Losing..."
+	line "is bad!"
 	prompt
 	db "@"
 

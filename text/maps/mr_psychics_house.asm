@@ -1,26 +1,26 @@
 _HM07PreReceiveText::
-	text "...Chut! Pas un"
-	line "mot!"
+	text "...Wait! Don't"
+	line "say a word!"
 
-	para "Tu veux ça?"
+	para "You wanted this!"
 	prompt
 
 _ReceivedHM07Text::
-	text "<PLAYER> obtient:"
+	text "<PLAYER> received"
 	line "@"
 	text_ram wStringBuffer
 	text "!@"
 	text_end
 
 _HM07ExplanationText::
-	text "CS07: Téléport!"
+	text "HM07 is Teleport!" 
 
-	para "Cette capacité"
-	line "permet de revenir"
-	cont "au dernier Centre"
-	cont "#mon visité!"
+	para "It can take you"
+	line "back to the last"
+	cont "#mon center"
+	cont "you visited!"
 
-	para "Dis adieu aux"
-	line "Cordes Sortie!"
+	para "Say goodbye to"
+	line "Escape Ropes!"
 	done
 

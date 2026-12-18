@@ -112,8 +112,8 @@ PlayerPCWithdraw:
 	ld hl, wTopMenuItemY
 	ld a, 11
 	ld [hli], a ; top menu item Y
-	ld a, 11
-	ld [hli], a ; top menu item X (cursor col; text starts at col 12)
+	ld a, 10
+	ld [hli], a ; top menu item X (cursor col; text starts at col 11)
 	xor a
 	ld [hli], a ; current menu item ID
 	inc hl
@@ -254,9 +254,9 @@ PCChooseQuantity:
 	ret
 
 PlayersPCMenuEntries:
-	db   "Retirer objet"
-	next "Stocker objet"
-	next "Déconnexion@"
+	db   "Withdraw item"
+	next "Deposit item"
+	next "Log off@"
 
 TurnedOnPC2Text:
 	TX_FAR _TurnedOnPC2Text

@@ -738,9 +738,9 @@ BagScreenDrawList:
 	pop af ; discard the unused quantity
 	ret
 .priceLocked
-	; same 7-cell block the price would occupy
+	; add one cell to the 7-cell block the price would occupy
 	pop hl
-	ld bc, SCREEN_WIDTH + 5 ; one row down and 5 columns right
+	ld bc, SCREEN_WIDTH + 4 ; one row down and 4 columns right
 	add hl, bc
 	ld de, MartItemLockedText
 	call PlaceString
@@ -837,7 +837,7 @@ IsMartItemLocked:
 	ret ; z = locked
 
 MartItemLockedText:
-	db "Indisp.@"
+	db "Sold out@"
 
 ; write "×N" at hl; a = quantity 1-99
 BagScreenDrawQty:
@@ -1456,13 +1456,13 @@ BagScreenPressSound:
 BagCompartmentNames:
 	dw .nameObjet, .nameUtilitaire, .nameImportant, .nameCT
 .nameObjet
-	db "Médicament@"
+	db "Medicine@"
 .nameImportant
 	db "Important@"
 .nameUtilitaire
-	db "Utilitaire@"
+	db "Utility@"
 .nameCT
-	db "CT/CS@"
+	db "TM/HM@"
 
 BagCompartmentCapacities:
 	; CT/CS pocket: owned TMs plus the 7 HM slots
@@ -1471,9 +1471,9 @@ BagCompartmentCapacities:
 BagScreenStartLogo:
 	db $CC, $CD, $CE, "@"
 BagScreenTriText:
-	db "Tri@"
+	db " ⇅ @"
 BagScreenBagLabelText:
-	db "Sac@"
+	db "Bag@"
 
 ; Print the player's money in the banner, cols 12-18. DisplayMoneyBox
 ; idiom: write the currency string first, then the BCD number over its
@@ -1533,13 +1533,13 @@ BagScreenCurrencyText:
 	db "      ¥@"
 
 BagScreenBuyTitle:
-	db "Achat@"
+	db "Buy@"
 BagScreenPCTitleText:
 	db "PC@"
 BagScreenSellingLine1:
-	db "Que désires-tu@"
+	db "What would you@"
 BagScreenSellingLine2:
-	db "vendre?@"
+	db "like to sell?@"
 
 BagScreenCannotSellText:
 	TX_FAR _TooImportantToTossText

@@ -1,24 +1,24 @@
 _VermilionFisherHouseText_Greeting::
-	text "Je suis le..."
-	line "Maître Pêcheur!"
+	text "I'm the Fishing"
+	line "Guru!"
 
-	para "La pêche...moi..."
-	line "J'adore ça!"
+	para "I simply Looove"
+	line "fishing!"
 
-	para "Et toi, p'tite"
-	line "tête?"
+	para "Do you like to"
+	line "fish?"
 	done
 
 _VermilionFisherHouseText_Agreed::
-	text "Terrib'! Toi,"
-	line "j't'aime bien!"
+	text "Grand! I like"
+	line "your style!"
 
-	para "Prends ça et..."
-	line "Pêche! Pêche!"
+	para "Take this and"
+	line "fish, young one!"
 	prompt
 
 _VermilionFisherHouseText_ReceivedRod::
-	text "<PLAYER> reçoit"
+	text "<PLAYER> received"
 	line "@"
 	text_ram wStringBuffer
 	text "!@"
@@ -26,29 +26,27 @@ _VermilionFisherHouseText_ReceivedRod::
 
 _VermilionFisherHouseText_Received::
 ;joenote - add hotkey info
-	text "Appuie sur SELECT"
-	line "pour l'utiliser"
-	cont "rapidement."
+	text "Press SELECT to"
+	line "use it quickly."
 
-	para "Pêcher, c'est la"
-	line "vie! Et la vie,"
-	cont "c'est la pêche!"
+	para "Fishing is a way"
+	line "of life!"
 
-	para "Du ruisseau"
-	line "jusqu'aux océans,"
-	cont "pêche, pêche et"
-	cont "pêche encore!"
+	para "From the seas to"
+	line "rivers, go out"
+	cont "and land the big"
+	cont "one, young one!"
 	done
 
 _VermilionFisherHouseText_Refused::
-	text "Oh...ben..."
-	line "C'est dommage..."
+	text "Oh... That's so"
+	line "disappointing..."
 	done
 
 _VermilionFisherHouseText_After::
-	text "B'jour à toi,"
+	text "Hello there,"
 	line "<PLAYER>!"
 
-	para "Ça mord?"
-	line "Hein? Hein?"
+	para "How are the fish"
+	line "biting?"
 	done

@@ -2485,9 +2485,9 @@ PrepareSurfingMinigameHighScoreScreen::
 INCBIN "gfx/pikachus_beach/printer_hi_score.tilemap"
 
 .PikachusBeachString:
-	db "Plage de Pikachu@"
+	db "Pikachu's Beach@"
 .HiScoreString:
-	db "Score de @"
+	db "Hi-Score @"
 .PointsString:
 	db "Points@"
 

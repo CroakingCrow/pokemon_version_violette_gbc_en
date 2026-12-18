@@ -170,11 +170,11 @@ Printer_GetMonStats:
 	db "№",$73,"⠄@"
 
 .Stats:
-	db   "Atq"
-	next "Déf"
-	next "Vit"
-	next "Atq.S"
-	next "Déf.S@"
+	db   "Atk"
+	next "Def"
+	next "Spd"
+	next "S.Atk"
+	next "S.Def@"
 
 .Blank:
 	db "--------------@"
