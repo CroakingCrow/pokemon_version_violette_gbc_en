@@ -257,7 +257,7 @@ Museum1FSign_Photo:
 	callba RestoreAfterPhoto
 	jp TextScriptEnd
 .caption
-	text "Site de fouilles,"
-	line "Mont Sélénite"
+	text "Excavation site,"
+	line "Mont Moon"
 	prompt
 	db "@"

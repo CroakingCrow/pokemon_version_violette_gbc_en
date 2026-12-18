@@ -139,7 +139,7 @@ CinnabarLabTradeRoomSign_Photo:
 	callba RestoreAfterPhoto
 	jp TextScriptEnd
 .caption
-	text "Tadmorv, créé par"
-	line "la pollution"
+	text "Grimer, by-product"
+	line "of urban waste"
 	prompt
 	db "@"

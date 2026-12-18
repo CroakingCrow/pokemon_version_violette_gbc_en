@@ -31,8 +31,8 @@ FuchsiaMeetingRoomSign_Photo:
 	callba RestoreAfterPhoto
 	jp TextScriptEnd
 .caption
-	text "Le grand Tauros"
-	line "fierté du Safari"
+	text "The great Tauros"
+	line "Safari's pride"
 	prompt
 	db "@"
 

@@ -206,7 +206,7 @@ LavenderFujisHouseSign_Photo:
 	callba RestoreAfterPhoto
 	jp TextScriptEnd
 .caption
-	text "Photo de famille"
-	line "de M. Fuji"
+	text "Family picture"
+	line "of Mr.Fuji"
 	prompt
 	db "@"

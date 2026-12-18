@@ -60,8 +60,8 @@ Route12GateUpstairsText_Place:
 	callba RestoreAfterPhoto
 	jp TextScriptEnd
 .caption
-	text "Vous voyez la"
-	line "Tour #mon!"
+	text "It's the #mon"
+	line "Tower!"
 	prompt
 	db "@"
 

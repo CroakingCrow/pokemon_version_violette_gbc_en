@@ -1,36 +1,34 @@
 _PewterPokecenterText2::
-	text "Quoi!?"
+	text "What!?"
 
-	para "La Team Rocket"
-	line "a investi le"
-	cont "Mont Sélénite!"
+	para "Team Rocket is"
+	line "at Mt.Moon? Huh?"
+	cont "I'm on the phone!"
 
-	para "Damnation!"
+	para "Scram!"
 	done
 
 _PewterPokecenterText3::
-	text "Les Centres"
-	line "#mon sont"
-	cont "formidables!"
+	text "#mon Centers are"
+	line "great!"
 
-	para "Ils soignent les"
-	line "#mon totale-"
-	cont "ment!"
+	para "They restore your"
+	line "#mon to full"
+	cont "health!"
 
-	para "Ils annulent même"
-	line "le sommeil, le"
-	cont "gel, le poison"
-	cont "et tout ça!"
+	para "Even canceling out"
+	line "Poison, Paralysis"
+	cont "and the like!"
 	done
 
 _PewterJigglypuffText::
-	text "Rondoudou: Dou!"
-	line "Doudouuuu!"
+	text "Jigglypuff: Puu"
+	line "pupuu!"
 	done
 
 _PewterJigglypuffSleepText::
-	text "La berceuse de"
-	line "Rondoudou était"
-	cont "à deux doigts de"
-	cont "vous endormir..."
+	text "Jigglypuff's"
+	line "lullaby almost"
+	cont "made everyone"
+	cont "doze off..."
 	prompt

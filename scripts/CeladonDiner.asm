@@ -83,8 +83,8 @@ CeladonDinerSign_Photo:
 	callba RestoreAfterPhoto
 	jp TextScriptEnd
 .caption
-	text "Au Caninos"
-	line "mal léché"
+	text "The Shaggy"
+	line "Growlithe"
 	prompt
 	db "@"
 

@@ -55,7 +55,7 @@ Route16WestHouseSign_Photo:
 	callba RestoreAfterPhoto
 	jp TextScriptEnd
 .caption
-	text "Salamèche, mon"
-	line "premier Pokémon"
+	text "Charmander, my"
+	line "first Pokémon"
 	prompt
 	db "@"

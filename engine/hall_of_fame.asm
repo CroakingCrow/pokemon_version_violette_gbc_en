@@ -102,7 +102,7 @@ AnimateHallOfFame:
 	ret
 
 HallOfFameText:
-	db "Célébrité@"
+	db "Hall of Fame@"
 
 HoFShowMonOrPlayer:
 	call ClearScreen
@@ -189,7 +189,7 @@ HoFDisplayMonInfo:
 	jp PlayCry
 
 HoFMonInfoText:
-	db   "Niveau/"
+	db   "Level/"
 	next "Type1/"
 	next "Type2/@"
 
@@ -277,10 +277,10 @@ HoFPrintTextAndDelay:
 	jp DelayFrames
 
 HoFPlayTimeText:
-	db "Durée jeu@"
+	db "Play time@"
 
 HoFMoneyText:
-	db "Argent@"
+	db "Money@"
 
 DexSeenOwnedText:
 	TX_FAR _DexSeenOwnedText
