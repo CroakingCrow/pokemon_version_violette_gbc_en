@@ -1,19 +1,17 @@
 _LavenderPokecenterText2::
-	text "Je viens"
-	line "d'emménager ici."
-	cont "Il paraît que"
-	cont "M.Fuji n'est pas"
-	cont "non plus du coin."
+	text "I just moved in."
+	line "It looks like Mr."
+	cont "Fuji isn't from"
+	cont "here either."
 	done
 
 _LavenderPokecenterText3::
-	text "J'ai vu la mère"
-	line "de Osselait se"
-	cont "faire tuer par la"
+	text "I saw Cubone's"
+	line "mother die trying"
+	cont "to escape from"
 	cont "Team Rocket!"
 
-	para "La Team Rocket"
-	line "ferait n'importe"
-	cont "quoi pour de"
-	cont "l'argent!"
+	para "Team Rocket will"
+	line "do anything for"
+	cont "the sake of gold!"
 	done

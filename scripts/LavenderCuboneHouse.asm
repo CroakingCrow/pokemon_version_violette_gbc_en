@@ -45,7 +45,7 @@ LavenderCuboneHouseSign_Photo:
 	callba RestoreAfterPhoto
 	jp TextScriptEnd
 .caption
-	text "Osselait"
-	line "mélancolique?"
+	text "Cubone, in"
+	line "melancholy?"
 	prompt
 	db "@"

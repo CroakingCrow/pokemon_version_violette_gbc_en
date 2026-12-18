@@ -67,6 +67,6 @@ ViridianForestEntranceSign_Place:
 	callba RestoreAfterPhoto
 	jp TextScriptEnd
 .caption
-	text "Forêt de Jade"
+	text "Viridian Forest"
 	prompt
 	db "@"

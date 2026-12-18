@@ -1,56 +1,53 @@
 _CeruleanCapeBattleText1::
-	text "Mon copain a des"
-	line "#mon trognons!"
-	cont "Je suis jalouse!"
+	text "My friend has a"
+	line "cute #mon."
+	cont "I'm so jealous!"
 	done
 
 _CeruleanCapeEndBattleText1::
-	text "J'suis"
-	line "pas jalouse,"
-	cont "j'suis nulle!"
+	text "I'm"
+	line "not so jealous!"
 	prompt
 
 _CeruleanCapeAfterBattleText1::
-	text "Tu viens du Mont"
-	line "Sélénite? Tu as"
-	cont "un Mélofée?"
+	text "You came from Mt."
+	line "Moon? Do you have"
+	cont "a Clefairy?"
 	done
 
 _CeruleanCapeShowedMonText::
-	text "Trop mignon ton"
-	line "Mélofée!"
+	text "So cute your"
+	line "Clefairy!"
 
-	para "Tiens, il parait"
-	line "qu'ils raffolent"
-	cont "de cette Pierre!"
+	para "Here, take it."
+	cont "I heard they love"
+	line "this Stone!"
 	prompt
 
 _CeruleanCapeText_Misty::
-	text "Ce cap sert"
-	line "souvent de point"
-	cont "de rencontre aux"
-	cont "amoureux."
+	text "This cape is a"
+	line "popular meeting"
+	cont "spot for lovers."
 
-	para "On dit qu'Ondine"
-	line "y aurait de"
-	cont "grands espoirs."
+	para "People say that"
+	line "Misty has high"
+	cont "hopes for it."
 	done
 
 _CeruleanCapeText_Alone::
-	text "Salut, y'a pers-"
-	line "onne avec toi?"
+	text "Hey, are you by"
+	line "yourself?"
 
-	para "Si tu viens au Cap"
-	line "Azuréen, autant"
-	cont "que ce soit avec"
-	cont "quelqu'un."
+	para "It's better to go"
+	line "to Cerulean Cape"
+	cont "with someone."
 	done
 
 _CeruleanCapeSign_Bill::
-	text "Villa"
-	line "Léo habite ici!"
+	text "Sea Cottage"
+	line "Bill lives here!"
 	done
 
 _CeruleanCapeSign_Cape::
-	text "Cap Azuréen"
+	text "Cerulean Cape"
 	done

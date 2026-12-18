@@ -1456,13 +1456,13 @@ BagScreenPressSound:
 BagCompartmentNames:
 	dw .nameObjet, .nameUtilitaire, .nameImportant, .nameCT
 .nameObjet
-	db "Objet@"
+	db "Item@"
 .nameImportant
 	db "Important@"
 .nameUtilitaire
-	db "Utilitaire@"
+	db "Utility@"
 .nameCT
-	db "CT/CS@"
+	db "TM/HM@"
 
 BagCompartmentCapacities:
 	; CT/CS pocket: owned TMs plus the 5 HM slots
@@ -1471,9 +1471,9 @@ BagCompartmentCapacities:
 BagScreenStartLogo:
 	db $CC, $CD, $CE, "@"
 BagScreenTriText:
-	db "Tri@"
+	db " ⇅ @"
 BagScreenBagLabelText:
-	db "Sac@"
+	db "Bag@"
 
 ; Print the player's money in the banner, cols 12-18. DisplayMoneyBox
 ; idiom: write the currency string first, then the BCD number over its
@@ -1533,13 +1533,13 @@ BagScreenCurrencyText:
 	db "      ¥@"
 
 BagScreenBuyTitle:
-	db "Achat@"
+	db "Buy@"
 BagScreenPCTitleText:
 	db "PC@"
 BagScreenSellingLine1:
-	db "Que désires-tu@"
+	db "Need anything?@"
 BagScreenSellingLine2:
-	db "vendre?@"
+	db "Sell?@"
 
 BagScreenCannotSellText:
 	TX_FAR _TooImportantToTossText

@@ -1,36 +1,36 @@
 _MasterBallDescription::
-	text "Ne peut pas"
-	next "échouer."
+	text "The best # Ball"
+	next "it never misses."
 	done
 
 _UltraBallDescription::
-	text "Plus performante"
-	next "qu'une SuperBall."
+	text "More powerful than"
+	next "a Great Ball."
 	done
 
 _GreatBallDescription::
-	text "Plus efficace qu'"
-	next "une # Ball."
+	text "More effective"
+	next "than a # Ball."
 	done
 
 _PokeBallDescription::
-	text "Permet de capturer"
-	next "les #mon."
+	text "An item for"
+	next "catching #mon."
 	done
 
 _TownMapDescription::
-	text "Montre votre pos-"
-	next "ition actuelle."
+	text "Shows your current"
+	next "location."
 	done
 
 _BicycleDescription::
-	text "Une bicyclette"
-	next "pliante rapide."
+	text "A folding bike for"
+	next "fast movement."
 	done
 
 _SurfboardDescription::
-	text "Permet de Surfer"
-	next "sans #mon."
+	text "Allows Surfing"
+	next "without #mon."
 	done
 
 _MoonStoneDescription::
@@ -41,603 +41,604 @@ _LeafStoneDescription::
 _MetalCoatDescription::
 _SoulStoneDescription::
 _MistStoneDescription::
-	text "Permet d'évoluer"
-	next "certains #mon."
+	text "Evolves certain"
+	next "kinds of #mon."
 	done
 
 _BerserkADNDescription::
-	text "Maximise les EVs"
-	next "d'un #mon."
+	text "Maximizes the EVs"
+	next "of a #mon."
 	done
 
 _MGeneDescription::
-	text "Augmente les IVs"
-	next "d'un #mon."
+	text "Increases the IVs"
+	next "of a #mon."
 	done
 
 _AntidoteDescription::
-	text "Soigne un #mon"
-	next "empoisonné."
+	text "Cures poisoned"
+	next "#mon."
 	done
 
 _BurnHealDescription::
-	text "Guérit un #mon"
-	next "brûlé."
+	text "Heals burned" 
+	next "#mon"
 	done
 
 _IceHealDescription::
-	text "Dégel un #mon"
-	next "gelé."
+	text "Thaws frozen" 
+	next "#mon"
 	done
 
 _AwakeningDescription::
-	text "Réveil un #mon"
-	next "endormi."
+	text "Awakens sleeping"
+	next "#mon."
 	done
 
 _ParlyzHealDescription::
-	text "Soigne un mon"
-	next "paralisé."
+	text "Heals paralyzed"
+	next "#mon."
 	done
 
 _FullRestoreDescription::
-	text "Restaure tous les"
-	next "PV et le statut."
+	text "Fully restores HP"
+	next "and status."
 	done
 
 _MaxPotionDescription::
-	text "Restaure tous les"
-	next "PV d'un #mon."
+	text "Fully restores"
+	next "#mon HP."
 	done
 
 _HyperPotionDescription::
-	text "Rend 200 PV à"
-	next "un #mon."
+	text "Restores #mon"
+	next "HP by 200."
 	done
 
 _SuperPotionDescription::
-	text "Rend 50 PV à"
-	next "un #mon."
+	text "Restores #mon"
+	next "HP by 50."
 	done
 
 _PotionDescription::
-	text "Rend 20 PV à"
-	next "un #mon."
+	text "Restores #mon"
+	next "HP by 20."
 	done
 
 _EscapeRopeDescription::
-	text "Permet de sortir"
-	next "d'une grotte,etc."
+	text "Use for escaping"
+	next "from caves, etc."
 	done
 
 _RepelDescription::
-	text "Eloigne les #-"
-	next "mon pour 100 pas."
+	text "Repels #mon"
+	next "for 100 steps."
 	done
 
 _OldAmberDescription::
-	text "Ambre fossilisée"
-	next "conten. de l'ADN."
+	text "Fossilized amber"
+	next "containing DNA."
 	done
 
 _HPUpDescription::
-	text "Augmente les PV"
-	next "d'un #mon."
+	text "Raises the HP"
+	next "of one #mon."
 	done
 
 _ProteinDescription::
-	text "Augmente l'Atq"
-	next "d'un #mon."
+	text "Raises the Attack"
+	next "of one #mon."
 	done
 
 _IronDescription::
-	text "Augmente la Déf"
-	next "d'un #mon."
+	text "Raises the Defense"
+	next "of one #mon."
 	done
 
 _CarbosDescription::
-	text "Augmente la Vit"
-	next "d'un #mon."
+	text "Raises the Speed"
+	next "of one #mon."
 	done
 
 _CalciumDescription::
-	text "Augmente l'Atq.Sp"
-	next "d'un #mon."
+	text "Raises the Sp.Atk"
+	next "of one #mon."
 	done
 
 _RareCandyDescription::
-	text "Augmente d'un"
-	next "niveau un #mon."
+	text "Raises the level"
+	next "of a #mon by 1."
 	done
 
 _DomeFossilDescription::
 _HelixFossilDescription::
-	text "Le fossile d'un"
-	next "#mon."
+	text "Fossilized shell"
+	next "of a #mon."
 	done
 
 _SecretKeyDescription::
-	text "Ouvre des portes."
+	text "Opens locked"
+	next "doors."
 	done
 
 _BikeVoucherDescription::
-	text "A échanger contre"
-	next "une Bicyclette."
+	text "To be exchanged"
+	next "for a Bicycle."
 	done
 
 _XAccuracyDescription::
-	text "Augmente la Pré"
-	next "pour un combat."
+	text "Raises accuracy"
+	next "in battle."
 	done
 
 _CardKeyDescription::
-	text "Ouvre barrières"
-	next "à la Sylphe SARL."
+	text "Opens doors at"
+	next "Silph Co."
 	done
 
 _NuggetDescription::
-	text "Fait en or pur."
-	next "Se vend cher."
+	text "Made of pure gold."
+	next "Sell high."
 	done
 
 _PokeDollDescription::
-	text "Permet d'échapper"
-	next "à un #mon."
+	text "Use to escape from"
+	next "a wild #mon."
 	done
 
 _FullHealDescription::
-	text "Supprime les"
-	next "soucis de statut."
+	text "Eliminates all"
+	next "status problems."
 	done
 
 _ReviveDescription::
-	text "Relève un #mon"
-	next "à 1/2 PV."
+	text "Restores a fainted"
+	next "#mon to 1/2HP."
 	done
 
 _MaxReviveDescription::
-	text "Relève entièrement"
-	next "un #mon."
+	text "Fully restores a"
+	next "fainted #mon."
 	done
 
 _GuardSpecDescription::
-	text "Empêche stats réd."
-	next "pour un combat."
+	text "Prevents stat"
+	next "reduction."
 	done
 
 _SuperRepelDescription::
-	text "Eloigne les #-"
-	next "mon pour 200 pas."
+	text "Repels #mon"
+	next "for 200 steps."
 	done
 
 _MaxRepelDescription::
-	text "Eloigne les #-"
-	next "mon pour 250 pas."
-	done
+	text "Repels #mon"
+	next "for 250 steps."
 
 _DireHitDescription::
-	text "Augmente les Crit"
-	next "pour un combat."
+	text "Raises critical"
+	next "hits in battle."
 	done
 
 _FreshWaterDescription::
-	text "Rend 50 PV à"
-	next "un #mon."
+	text "Restores #mon"
+	next "HP by 50."
 	done
 
 _SodaPopDescription::
-	text "Rend 60 PV à"
-	next "un #mon."
+	text "Restores #mon"
+	next "HP by 60."
 	done
 
 _LemonadeDescription::
-	text "Rend 80 PV à"
-	next "un #mon."
+	text "Restores #mon"
+	next "HP by 80."
 	done
 
 _SSTicketDescription::
-	text "Un ticket pour"
-	next "l'Océane."
+	text "A ticket for the"
+	next "S.S.Anne."
 	done
 
 _GoldTeethDescription::
-	text "Dent en or de"
-	next "Baoba le Gardien."
+	text "Gold teeth of"
+	next "Baoba the Warden."
 	done
 
 _XAttackDescription::
-	text "Augmente l'Atq"
-	next "pour un combat."
+	text "Raises Attack in"
+	next "battle."
 	done
 
 _XDefendDescription::
-	text "Augmente la Déf"
-	next "pour un combat."
+	text "Raises Defense in"
+	next "battle."
 	done
 
 _XSpeedDescription::
-	text "Augmente la Vit"
-	next "pour un combat."
+	text "Raises Speed in"
+	next "battle."
 	done
 
 _XSpAttackDescription::
-	text "Augmente l'Atq.Sp"
-	next "pour un combat."
+	text "Raises Sp.Attack"
+	next "in battle."
 	done
 
 _CoinCaseDescription::
-	text "Contient jusqu'à"
-	next "9999 Jetons."
+	text "Holds up to"
+	next "9999 Coins."
 	done
 
 _OaksParcelDescription::
-	text "Un colis déstiné"
-	next "au Prof. Chen."
+	text "A package to be"
+	next "delivered to"
+	cont "Prof.Oak."
 	done
 
 _ItemfinderDescription::
-	text "Cherche les objets"
-	next "invisibles."
+	text "Checks for unseen"
+	next "items in the area."
 	done
 
 _SilphScopeDescription::
-	text "Un appareil pour"
-	next "voir l'invisible."
+	text "A device to see"
+	next "invisible things."
 	done
 
 _PokeFluteDescription::
-	text "Réveil n'importe"
-	next "quel #mon."
+	text "Wakes up any"
+	next "#mon."
 	done
 
 _LiftKeyDescription::
-	text "Clé de l'asc. de"
-	next "la base Rocket."
+	text "Key to the Rocket"
+	next "Hideout elevator."
 	done
 
 _ExpAllDescription::
-	text "Partage les points"
-	next "d'exp de combat."
+	text "Shares battle"
+	next "Exp. points."
 	done
 
 _ExpCatchUpDescription::
-	text "Boost l'Exp des"
-	next "#mon en retard."
+	text "Boosts Exp. for"
+	next "weaker #mon."
 	done
 
 _OldRodDescription::
-	text "Utilise sur l'eau"
-	next "pour pêcher."
+	text "Use on water to"
+	next "fish."
 	done
 
 _GoodRodDescription::
-	text "Une bonne Canne"
-	next "pour la pêche."
+	text "A good fishing"
+	next "rod."
 	done
 
 _SuperRodDescription::
-	text "La meilleure Canne"
-	next "pour la pêche."
+	text "The best fishing"
+	next "rod."
 	done
 
 _PPUpDescription::
-	text "Augmente les PP"
-	next "d'une capacité."
+	text "Raises max PP of"
+	next "a selected move."
 	done
 
 _EtherDescription::
-	text "Restaure 10 PP"
-	next "d'une capacité."
+	text "Restores PP of"
+	next "one move by 10."
 	done
 
 _MaxEtherDescription::
-	text "Restaure tous les"
-	next "PP d'une capa."
+	text "Fully restores PP"
+	next "of one move."
 	done
 
 _ElixerDescription::
-	text "Restaure 10 PP à"
-	next "toutes les capa."
+	text "Restores PP of"
+	next "all moves by 10."
 	done
 
 _MaxElixerDescription::
-	text "Restaure tous les"
-	next "PP d'un #mon."
+	text "Fully restores PP"
+	next "of a #mon."
 	done
 
 _ZincDescription::
-	text "Augmente la Déf.Sp"
-	next "d'un #mon."
+	text "Raises the Sp.Def"
+	next "of one #mon."
 	done
 
 _XSpDefDescription::
-	text "Augmente la Déf.Sp"
-	next "en combat."
+	text "Raises Sp.Defense"
+	next "in battle."
 	done
 
 _PhotoAlbumDescription::
-	text "Album photo. Util."
-	next "pour l'ouvrir."
+	text "A Photo Album."
+	next "Open with Use."
 	done
 
 _MusicPlayerDescription::
-	text "Un Baladeur"
-	next "dernier cri!"
+	text "A brand new Music"
+	next "Player!"
 	done
 
 _HM01Description::
-	text "Coupe:Insecte"
-	next "Dég: 55;Pré: 100"
+	text "Cut:Bug"
+	next "Power:55 Acc:100"
 	done
 
 _HM02Description::
-	text "Vol:Vol"
-	next "Dég: 90; Pré: 100"
+	text "Fly:Flying"
+	next "Power:90 Acc:100"
 	done
 
 _HM03Description::
-	text "Surf:Eau"
-	next "Dég: 95;Pré: 100"
+	text "Surf:Water"
+	next "Power:95 Acc:100"
 	done
 
 _HM04Description::
-	text "Force:Combat"
-	next "Dég: 80;Pré: 100"
+	text "Strength:Fight"
+	next "Power:80 Acc:100"
 	done
 
 _HM05Description::
 	text "Flash:Electr"
-	next "Dég: -;Pré: 100"
+	next "Power:- Acc:100"
 	done
 
 _TM01Description::
-	text "Ultimapoing:Combat"
-	next "Dég: 80;Pré: 85"
+	text "MegaPunch:Fight"
+	next "Power:80 Acc:85"
 	done
 
 _TM02Description::
-	text "Coupe-Vent:Vol"
-	next "Dég: 80;Pré: 100"
+	text "RazorWind:Flying"
+	next "Power:80 Acc:100"
 	done
 
 _TM03Description::
-	text "Danse-Lames:Normal"
-	next "Dég: -;Pré: -"
+	text "SwordsDance:Normal"
+	next "Power:- Acc:-"
 	done
 
 _TM04Description::
-	text "Lance-Flamme:Feu"
-	next "Dég: 95;Pré: 100"
+	text "Flamethrower:Fire"
+	next "Power:95 Acc:100"
 	done
 
 _TM05Description::
-	text "Ultimawashi:Combat"
-	next "Dég: 120;Pré: 75"
+	text "MegaKick:Fight"
+	next "Power:120 Acc:75"
 	done
 
 _TM06Description::
-	text "Toxik:Poison"
-	next "Dég: -;Pré: 85"
+	text "Toxic:Poison"
+	next "Power:- Acc:85"
 	done
 
 _TM07Description::
-	text "Empal'Korne:Normal"
-	next "Dég: -;Pré: 30"
+	text "HornDrill:Normal"
+	next "Power:- Acc:30"
 	done
 
 _TM08Description::
-	text "Plaquage:Normal"
-	next "Dég: 85;Pré: 100"
+	text "BodySlam:Normal"
+	next "Power:85 Acc:100"
 	done
 
 _TM09Description::
-	text "Bélier:Normal"
-	next "Dég: 90;Pré: 85"
+	text "TakeDown:Normal"
+	next "Power:90 Acc:85"
 	done
 
 _TM10Description::
-	text "Damoclès:Normal"
-	next "Dég: 120;Pré: 100"
+	text "DoubleEdge:Normal"
+	next "Power:120 Acc:100"
 	done
 
 _TM11Description::
-	text "Bulles d'O:Eau"
-	next "Dég: 65;Pré: 100"
+	text "BubbleBeam:Water"
+	next "Power:65 Acc:100"
 	done
 
 _TM12Description::
-	text "Pistolet à O:Eau"
-	next "Dég: 40;Pré: 100"
+	text "WaterGun:Water"
+	next "Power:40 Acc:100"
 	done
 
 _TM13Description::
-	text "Laser Glace:Glace"
-	next "Dég: 95;Pré: 100"
+	text "IceBeam:Ice"
+	next "Power:95 Acc:100"
 	done
 
 _TM14Description::
-	text "Blizzard:Glace"
-	next "Dég: 120;Pré: 70"
+	text "Blizzard:Ice"
+	next "Power:120 Acc:70"
 	done
 
 _TM15Description::
-	text "Ultralaser:Normal"
-	next "Dég: 150;Pré: 90"
+	text "HyperBeam:Normal"
+	next "Power:150 Acc:90"
 	done
 
 _TM16Description::
-	text "Jackpot:Normal"
-	next "Dég: 40;Pré: 100"
+	text "PayDay:Normal"
+	next "Power:40 Acc:100"
 	done
 
 _TM17Description::
-	text "Sacrifice:Combat"
-	next "Dég: 80;Pré: 80"
+	text "Submission:Fight"
+	next "Power:80 Acc:80"
 	done
 
 _TM18Description::
-	text "Riposte:Combat"
-	next "Dég: -;Pré: 100"
+	text "Counter:Fight"
+	next "Power:- Acc:100"
 	done
 
 _TM19Description::
-	text "FrappeAtlas:Combat"
-	next "Dég: -;Pré: 100"
+	text "SeismicToss:Fight"
+	next "Power:- Acc:100"
 	done
 
 _TM20Description::
-	text "PlaieCroix:Insecte"
-	next "Dég: 80;Pré: 100"
+	text "XScissor:Bug"
+	next "Power:80 Acc:100"
 	done
 
 _TM21Description::
-	text "MégaSangsue:Plante"
-	next "Dég: 40;Pré: 100"
+	text "MegaDrain:Grass"
+	next "Power:40 Acc:100"
 	done
 
 _TM22Description::
-	text "LanceSoleil:Plante"
-	next "Dég: 140;Pré: 100"
+	text "SolarBeam:Grass"
+	next "Power:140 Acc:100"
 	done
 
 _TM23Description::
-	text "Draco-Rage:Dragon"
-	next "Dég: -;Pré: 100"
+	text "DragonRage:Dragon"
+	next "Power:- Acc:100"
 	done
 
 _TM24Description::
-	text "Tonnerre:Electr"
-	next "Dég: 95;Pré: 100"
+	text "Thunderbolt:Electr"
+	next "Power:95 Acc:100"
 	done
 
 _TM25Description::
-	text "FatalFoudre:Electr"
-	next "Dég: 120;Pré: 70"
+	text "Thunder:Electr"
+	next "Power:120 Acc:70"
 	done
 
 _TM26Description::
-	text "Séisme:Sol"
-	next "Dég: 100;Pré: 100"
+	text "Earthquake:Ground"
+	next "Power:100 Acc:100"
 	done
 
 _TM27Description::
-	text "Abîme:Sol"
-	next "Dég: -;Pré: 30"
+	text "Fissure:Ground"
+	next "Power:- Acc:30"
 	done
 
 _TM28Description::
-	text "Tunnel:Sol"
-	next "Dég: 80;Pré: 100"
+	text "Dig:Ground"
+	next "Power:80 Acc:100"
 	done
 
 _TM29Description::
-	text "Psyko:Psy"
-	next "Dég: 90;Pré: 100"
+	text "Psychic:Psychic"
+	next "Power:90 Acc:100"
 	done
 
 _TM30Description::
-	text "Téléport:Psy"
-	next "Dég: -;Pré: -"
+	text "Teleport:Psychic"
+	next "Power:- Acc:-"
 	done
 
 _TM31Description::
-	text "Copie:Normal"
-	next "Dég: -;Pré: -"
+	text "Mimic:Normal"
+	next "Power:- Acc:-"
 	done
 
 _TM32Description::
-	text "Reflet:Normal"
-	next "Dég: -;Pré: -"
+	text "DoubleTeam:Normal"
+	next "Power:- Acc:-"
 	done
 
 _TM33Description::
-	text "Protection:Psy"
-	next "Dég: -;Pré: -"
+	text "Reflect:Psychic"
+	next "Power:- Acc:-"
 	done
 
 _TM34Description::
-	text "Patience:Roche"
-	next "Dég: -;Pré: -"
+	text "Bide:Rock"
+	next "Power:- Acc:-"
 	done
 
 _TM35Description::
-	text "Métronome:Normal"
-	next "Dég: -;Pré: -"
+	text "Metronome:Normal"
+	next "Power:- Acc:-"
 	done
 
 _TM36Description::
-	text "Destruction:Normal"
-	next "Dég: 200;Pré: 100"
+	text "SelfDestruc:Normal"
+	next "Power:200 Acc:100"
 	done
 
 _TM37Description::
-	text "Bomb-Beurk:Poison"
-	next "Dég: 95;Pré: 100"
+	text "SludgeBomb:Poison"
+	next "Power:95 Acc:100"
 	done
 
 _TM38Description::
-	text "Déflagration:Feu"
-	next "Dég: 120;Pré: 85"
+	text "FireBlast:Fire"
+	next "Power:120 Acc:85"
 	done
 
 _TM39Description::
-	text "Météores:Normal"
-	next "Dég: 60;Pré: -"
+	text "Swift:Normal"
+	next "Power:60 Acc:-"
 	done
 
 _TM40Description::
-	text "Coud'Krâne:Normal"
-	next "Dég: 100;Pré: 100"
+	text "SkullBash:Normal"
+	next "Power:100 Acc:100"
 	done
 
 _TM41Description::
-	text "GigaSangsue:Plante"
-	next "Dég: 75;Pré: 100"
+	text "GigaDrain:Grass"
+	next "Power:75 Acc:100"
 	done
 
 _TM42Description::
-	text "Ball'Ombre:Spectre"
-	next "Dég: 80;Pré: 100"
+	text "ShadowBall:Ghost"
+	next "Power:80 Acc:100"
 	done
 
 _TM43Description::
-	text "Piqué:Vol"
-	next "Dég: 140;Pré: 100"
+	text "SkyAttack:Flying"
+	next "Power:140 Acc:100"
 	done
 
 _TM44Description::
-	text "Repos:Psy"
-	next "Dég: -;Pré: -"
+	text "Rest:Psychic"
+	next "Power:- Acc:-"
 	done
 
 _TM45Description::
-	text "Cage-Eclair:Electr"
-	next "Dég: -;Pré: 100"
+	text "ThunderWave:Electr"
+	next "Power:- Acc:100"
 	done
 
 _TM46Description::
-	text "Vibrobscur:Ténèbre"
-	next "Dég: 80;Pré: 100"
+	text "DarkPulse:Dark"
+	next "Power:80 Acc:100"
 	done
 
 _TM47Description::
 	text "Explosion:Normal"
-	next "Dég: 250;Pré: 100"
+	next "Power:250 Acc:100"
 	done
 
 _TM48Description::
-	text "Eboulement:Roche"
-	next "Dég: 80;Pré: 95"
+	text "RockSlide:Rock"
+	next "Power:80 Acc:95"
 	done
 
 _TM49Description::
-	text "Triplattaq.:Normal"
-	next "Dég: 80;Pré: 100"
+	text "TriAttack:Normal"
+	next "Power:80 Acc:100"
 	done
 
 _TM50Description::
-	text "Clonage:Normal"
-	next "Dég: -;Pré: -"
+	text "Substitute:Normal"
+	next "Power:- Acc:-"
 	done
 
 _UnusedItemDescription::

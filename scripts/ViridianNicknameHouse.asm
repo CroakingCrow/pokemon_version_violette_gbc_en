@@ -42,7 +42,7 @@ ViridianNicknameHouseSign_Photo:
 	callba RestoreAfterPhoto
 	jp TextScriptEnd
 .caption
-	text "Piafabec fondant"
-	line "sur sa proie"
+	text "Spearow swooping"
+	line "down on its prey"
 	prompt
 	db "@"

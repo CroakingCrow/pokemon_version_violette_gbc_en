@@ -265,14 +265,13 @@ CeladonMartRoofSign_Place:
 	callba RestoreAfterPhoto
 	jp TextScriptEnd
 .binoculars
-	text "Vous regardez"
-	line "dans les jumelles"
-	cont "qui pointent vers"
-	cont "l'Est."
+	text "Looked into the"
+	line "binoculars facing"
+	cont "East..."
 	prompt
 	db "@"
 .caption
-	text "On peut voir"
-	line "Saffrania d'ici!"
+	text "It's Saffron City"
+	line "in the distance!"
 	prompt
 	db "@"

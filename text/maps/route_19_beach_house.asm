@@ -1,33 +1,31 @@
 _Route19BeachHouseText_FisherGreeting::
-	text "Yo comment k'ça"
-	line "va? Le Dave"
-	cont "est le Boss"
-	cont "des Surfeurs!"
+	text "Yo, how ya doin'?"
+	line "Dude's the king of"
+	cont "Surfing!"
 
-	para "Quand il est dans"
-	line "l'tube, c'est"
-	cont "d'la totale"
-	cont "adrénaline!"
+	para "When he shoot the"
+	line "tube, the tunes"
+	cont "hit the groove!"
 
-	para "J'cause qu'aux"
-	line "vrais Surfeurs,"
-	cont "alors parle à"
-	cont "ma main!"
+	para "I only chat with"
+	line "real Surfers, so"
+	cont "talk to the hand!"
 	done
 
 _Route19BeachHousePikachuText::
-	text "Dave: Pikaaan!"
+	text "Dude: Pikaaa!"
 	done
 
 _Route19BeachHouseSign_Poster1::
-	text "Astuce de Dave"
+	text "Dude's tip"
 
-	para "Après un flip,"
-	line "aligner le Surf"
-	cont "avec la vague!"
+	para "After flips, line"
+	line "the board up with"
+	cont "a wave for a cool"
+	cont "effect!"
 	done
 
 _Route19BeachHouseSign_Shelves::
-	text "Hot Dogs et"
-	line "Burgers à gogo!"
+	text "Dogs and burgers"
+	line "on special today!"
 	done
