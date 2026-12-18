@@ -59,8 +59,8 @@ Route15GateUpstairsText_Place:
 	callba RestoreAfterPhoto
 	jp TextScriptEnd
 .caption
-	text "Vous voyez deux"
-	line "petites îles!"
+	text "It's two small"
+	line "islands!"
 	prompt
 	db "@"
 

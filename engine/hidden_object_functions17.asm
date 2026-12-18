@@ -59,19 +59,18 @@ Route12UpstairsBinocularsText_Photo:
 	callba RestoreAfterPhoto
 	jp TextScriptEnd
 .binocularsText
-	text "Vous regardez"
-	line "dans les jumelles"
-	cont "qui pointent vers"
-	cont "le Nord."
+	text "Looked into the"
+	line "binoculars facing"
+	cont "North."
 
-	para "Vous voyez la"
-	line "Centrale!"
+	para "It's the Power"
+	line "Plant!"
 	prompt
 	db "@"
 .caption
-	text "Oh! Un magnifique"
-	line "oiseau vole au"
-	cont "dessus!"
+	text "Oh! A magnificent"
+	line "bird is soaring"
+	cont "above!"
 	prompt
 	db "@"
 
@@ -97,16 +96,16 @@ Route15UpstairsBinocularsText_Photo:
 	callba RestoreAfterPhoto
 	jp TextScriptEnd
 .binocularsText
-	text "Vous regardez"
-	line "dans les jumelles"
-	cont "qui pointent vers"
-	cont "le Sud-Ouest..."
+	text "Looked into the"
+	line "binoculars facing"
+	cont "Southwest..."
 	prompt
 	db "@"
 .caption
-	text "Un grand et bel"
-	line "oiseau vole vers"
-	cont "la mer."
+	text "A great and"
+	line "beautiful bird is"
+	cont "flying towards"
+	cont "the sea."
 	prompt
 	db "@"
 
@@ -146,20 +145,19 @@ Route18UpstairsBinocularsText_Photo:
 	callba RestoreAfterPhoto
 	jp TextScriptEnd
 .binocularsText
-	text "Vous regardez"
-	line "dans les jumelles"
-	cont "qui pointent vers"
-	cont "le Sud..."
+	text "Looked into the"
+	line "binoculars facing"
+	cont "South..."
 
-	para "Vous voyez le"
-	line "Volcan Cramoisi."
+	para "It's Cinnabar"
+	line "Volcano."
 	prompt
 	db "@"
 .caption
-	text "Wouah, on dira"
-	line "qu'un oiseau"
-	cont "plonge dans la"
-	cont "lave!"
+	text "Whoa, it looks"
+	line "like a bird is"
+	cont "diving into the" 
+	cont "lava!"
 	prompt
 	db "@"
 
@@ -327,10 +325,10 @@ LinkCableHelpText2:
 	db "@"
 
 HowToLinkText:
-	db   "Câble Link"
-	next "Colisée"
-	next "Centre Troc"
-	next "Ne plus lire@"
+	db   "How to link"
+	next "Colosseum"
+	next "Trade Center"
+	next "Stop reading@"
 
 LinkCableInfoTexts:
 	dw LinkCableInfoText1
@@ -444,14 +442,14 @@ ViridianSchoolBlackboardText2:
 	db "@"
 
 StatusAilmentText1:
-	db   " Som"
+	db   " Slp"
 	next " Psn"
 	next " Par@"
 
 StatusAilmentText2:
-	db   " Brû"
-	next " Gel"
-	next " Ret@"
+	db   " Brn"
+	next " Frz"
+	next " Quit@"
 
 ViridianBlackboardStatusPointers:
 	dw ViridianBlackboardSleepText

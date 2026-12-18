@@ -177,8 +177,9 @@ FanClubText_Sign1_Photo:
 	callba RestoreAfterPhoto
 	jp TextScriptEnd
 .caption
-	text "Ecoutons l'avis"
-	line "des autres!"
+	text "Let's all listen"
+	line "politely to other"
+	cont "trainers!"
 	prompt
 	db "@"
 
@@ -192,7 +193,7 @@ FanClubText_Sign2_Photo:
 	callba RestoreAfterPhoto
 	jp TextScriptEnd
 .caption
-	text "Si on te nargue,"
-	line "nargue en retour!"
+	text "If someone brags,"
+	line "brag right back!"
 	prompt
 	db "@"

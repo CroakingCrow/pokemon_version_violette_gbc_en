@@ -349,63 +349,63 @@ PhotoAlbumNames:
 	dw MewtwoName
 ASSERT (@ - PhotoAlbumNames) / 2 == PHOTO_COUNT, "photo album: add a name"
 SpearowName:
-	db " 1.Piafabec@"
+	db " 1.Spearow@"
 NidoranFName:
 	db " 2.Nidoran♀@"
 AbraName:
 	db " 3.Abra@"
 BulbasaurName:
-	db " 4.Bulbizarre@"
+	db " 4.Bulbasaur@"
 RapidashName:
-	db " 5.Galopa@"
+	db " 5.Rapidash@"
 PidgeyName:
-	db " 6.Roucool@"
+	db " 6.Pidgey@"
 RattataName:
 	db " 7.Rattata@"
 PikachuName:
 	db " 8.Pikachu@"
 FossilName:
-	db " 9.Fossiles@"
+	db " 9.Fossils@"
 CuboneName:
-	db "10.Osselait@"
+	db "10.Cubone@"
 MrFujiName:
 	db "11.Mr.Fuji@"
 EeveeName:
-	db "12.Evoli@"
+	db "12.Eevee@"
 GrowlitheName:
-	db "13.Caninos@"
+	db "13.Growlithe@"
 MagnetonName:
-	db "14.Magnéton@"
+	db "14.Magneton@"
 HitmonchanName:
-	db "15.Tygnon@"
+	db "15.Hitmonchan@"
 HitmonleeName:
-	db "16.Kicklee@"
+	db "16.Hitmonlee@"
 PorygonName:
 	db "17.Porygon@"
 SquirtleName:
-	db "18.Carapuce@"
+	db "18.Squirtle@"
 TaurosName:
 	db "19.Tauros@"
 PikachuSurferName:
-	db "20.Pika Surf@"
+	db "20.Surf Pika@"
 DratiniName:
-	db "21.Minidraco@"
+	db "21.Dratini@"
 MoonStoneName:
-	db "22.Pierre Lune@"
+	db "22.Moon Stone@"
 CharmanderName:
-	db "23.Salamèche@"
+	db "23.Charmander@"
 GrimerName:
-	db "24.Tadmorv@"
+	db "24.Grimer@"
 ZapdosName:
-	db "25.Electhor@"
+	db "25.Zapdos@"
 MoltresName:
-	db "26.Sulfura@"
+	db "26.Moltres@"
 ArticunoName:
-	db "27.Artikodin@"
+	db "27.Articuno@"
 MewName:
 	db "28.Mew@"
 PikachuFatName:
-	db "29.Pika Dodu@"
+	db "29.Fat Pika@"
 MewtwoName:
 	db "30.Mewtwo@"
 
