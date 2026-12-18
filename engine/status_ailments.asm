@@ -12,9 +12,9 @@ PrintStatusAilment:
 	ret z
 	ld a, "S"
 	ld [hli], a
-	ld a, "o"
+	ld a, "l"
 	ld [hli], a
-	ld [hl], "m"
+	ld [hl], "p"
 	ret
 .psn
 	ld a, "P"
@@ -28,14 +28,14 @@ PrintStatusAilment:
 	ld [hli], a
 	ld a, "r"
 	ld [hli], a
-	ld [hl], "û"
+	ld [hl], "n"
 	ret
 .frz
-	ld a, "G"
+	ld a, "F"
 	ld [hli], a
-	ld a, "e"
+	ld a, "r"
 	ld [hli], a
-	ld [hl], "l"
+	ld [hl], "z"
 	ret
 .par
 	ld a, "P"

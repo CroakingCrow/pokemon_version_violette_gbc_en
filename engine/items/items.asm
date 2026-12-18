@@ -981,8 +981,8 @@ ItemUseMedicine:
 	ld [wActionResultOrTookBattleTurn], a ; item use failed
 	jp PrintText
 .emptyPartyText
-	text "Tu n'as aucun"
-	line "#mon!"
+	text "You don't have"
+	line "any #mon!"
 	prompt
 .notUsingSoftboiled
 	call DisplayPartyMenu
@@ -1704,12 +1704,12 @@ LevelMaxText:
 	db "@"
 
 VitaminText:
-	db "PV@"
-	db "Atq@"
-	db "Déf@"
-	db "Vit@"
-	db "Atq.Sp@"
-	db "Déf.Sp@"
+	db "HP@"
+	db "Atk@"
+	db "Def@"
+	db "Spd@"
+	db "Sp.Atk@"
+	db "Sp.Def@"
 
 ItemUseBait:
 	ld hl, ThrewBaitText

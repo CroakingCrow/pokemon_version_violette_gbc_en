@@ -30,10 +30,10 @@ CeruleanPrinterText_Printer:
 	ld [wDoNotWaitForButtonPressAfterDisplayingText], a
 	jp TextScriptEnd
 
-;shown above the printer menu, like the "allume le PC" texts
+;shown above the printer menu, like the "turned on the pc" texts
 .turnedOnPrinterText
-	text "<PLAYER> allume"
-	line "l'imprimante."
+	text "<PLAYER> turned on"
+	line "the printer."
 	prompt
 	db "@"
 
@@ -47,8 +47,8 @@ CeruleanPrinterSign_Photo:
 	callba RestoreAfterPhoto
 	jp TextScriptEnd
 .caption
-	text "Abra se reposant"
-	line "face à Azuria"
+	text "Abra resting close"
+	line "to Cerulean City"
 	prompt
 	db "@"
 

@@ -32,7 +32,7 @@ PewterNidoranHouseSign_Photo:
 	callba RestoreAfterPhoto
 	jp TextScriptEnd
 .caption
-	text "Nidoran♀ enterrant"
-	line "une #ball"
+	text "Nidoran♀ burying"
+	line "a # Ball"
 	prompt
 	db "@"

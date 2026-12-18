@@ -3,5 +3,5 @@ _VoltorbBattleText::
 	done
 
 _ZapdosBattleText::
-	text "Yahou!@"
+	text "Gyaoo!@"
 	text_end

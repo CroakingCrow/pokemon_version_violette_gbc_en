@@ -1,57 +1,55 @@
 ;joenote - text for random trainer
 _RandTrainerNotReady::
-	text "J'vais me faufiler"
-	line "dans la Caverne"
-	cont "Azurée pendant"
-	cont "qu'tous le monde"
-	cont "est occupé avec"
-	cont "la finale de la"
-	cont "Ligue #mon."
+	text "I'll sneak into"
+	line "Cerulean Cave"
+	cont "when everyone is"
+	cont "busy with the"
+	cont "#mon League"
+	cont "finals."
 	
-	para "Doit y'avoir un"
-	line "bon magot là-"
-	cont "d'ssous."
+	para "There has to be"
+	line "some good loot"
+	cont "down there."
 	done
 
 _RandTrainerIntro::
-	text "Je suis heureux"
-	line "d'être sorti d'la"
-	cont "Caverne Azurée en"
-	cont "un seul morceau."
+	text "I barely made it"
+	line "out of Cerulean"
+	cont "Cave alive."
 	
-	para "J'y ai choppé ces"
-	line "étranges"
-	cont "Métamorph qui"
-	cont "copient tout."
+	para "I caught those"
+	line "weird Dittos that"
+	cont "mimic everything."
 	done
-	
-_RandTrainerChallenge::
-	text "Ça te dit de les"
-	line "tester?"
 
-	para "Je te donnerai"
-	line "un truc que j'ai"
-	cont "trouvé là-bas si"
-	cont "tu me bas 5 fois"
-	cont "de suite sans"
-	cont "sortir d'ici!"
+_RandTrainerChallenge::
+	text "How about we test"
+	line "them out?"
+
+	para "I'll give you"
+	line "something I found"
+	cont "in the cave if"
+	cont "you can beat me 5"
+	cont "times in a row"
+	cont "without leaving"
+	cont "this place!"
 	done
 	
 _RandTrainerBye::
-	text "A plus tard."
+	text "Later then."
 	done
 	
 _RandTrainerPre::
-	text "Que la bataille"
-	line "commence!"
+	text "Let the battle"
+	line "begin!"
 	done
 	
 _RandTrainerPost::
 	text "Okay!"
-	line "Bien joué!"
+	line "Battle over."
 	prompt
 
 _RandTrainerWin::
-	text "Bravo! Voilà"
-	line "pour toi!"
+	text "Well done! Here's"
+	line "your prize!"
 	prompt

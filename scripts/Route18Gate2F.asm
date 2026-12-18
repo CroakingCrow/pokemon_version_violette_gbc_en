@@ -27,10 +27,10 @@ Route18GateUpstairsText_Place:
 	callba RestoreAfterPhoto
 	jp TextScriptEnd
 .caption
-	text "Bourg Palette est"
-	line "visible d'ici,"
-	cont "vous voyez même"
-	cont "votre maison!"
+	text "It's Pallet Town in"
+	line "the distance!"
+	cont "<PLAYER>'s house"
+	cont "can even be seen!"
 	prompt
 	db "@"
 

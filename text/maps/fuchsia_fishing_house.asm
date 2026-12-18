@@ -1,60 +1,55 @@
 _FuchsiaFisherHouseText_Greeting::
-	text "Je suis le grand"
-	line "frère du Maître"
-	cont "Pêcheur!"
+	text "I'm the Fishing"
+	line "Guru's older"
+	cont "brother!"
 
-	para "Moi, mon truc,"
-	line "c'est la pêche!"
+	para "I simply Looove"
+	line "fishing!"
 
-	para "T'aimes la"
-	line "pêche, petit?"
+	para "Do you like to"
+	line "fish?"
 	done
 
 _FuchsiaFisherHouseText_Agreed::
-	text "Cool! T'as l'air"
-	line "d'un bon gars!"
+	text "Grand! I like"
+	line "your style!"
 
-	para "Prends ça!"
-	line "Que la Grand'"
-	cont "Pêche soit avec"
-	cont "toi, p'tit!"
+	para "Take this and"
+	line "fish, young one!"
 	prompt
 
 _FuchsiaFisherHouseText_ReceivedRod::
-	text "<PLAYER> reçoit"
-	line "la @"
+	text "<PLAYER> received"
+	line "a @"
 	text_ram wStringBuffer
 	text "!@"
 	text_end
 
 ;joenote - add hotkey info
 _FuchsiaFisherHouseText_RodHotkey::
-	text "Appuie sur SELECT"
-	line "pour l'utiliser"
-	cont "rapidement!"
+	text "Press SELECT to"
+	line "use it quickly!"
 	done
 
 _FuchsiaFisherHouseText_Refused::
-	text "Oh...Pas cool!"
-	line "Pas cool du tout!"
+	text "Oh... That's so"
+	line "disappointing..."
 	done
 
 ;joenote - swap super and good rod locations
 _FuchsiaFisherHouseText_AfterRod::
-	text "Salut,"
+	text "Hello there,"
 	line "<PLAYER>!"
 
-	para "Utilise la Mega"
-	line "Canne dans n'im-"
-	cont "porte quelle eau!"
-	cont "Tu peux attraper"
-	cont "pleins de #mon"
-	cont "différents."
+	para "Use the Super Rod"
+	line "in any water!"
+	cont "You can catch"
+	cont "different kinds"
+	cont "of #mon."
 
-	para "Appuie sur SELECT"
-	line "pour l'utiliser"
-	cont "rapidement."
+	para "Press SELECT to"
+	line "use it quickly!"
 
-	para "Essaie de pêcher"
-	line "quand tu le peux!"
+	para "Try fishing"
+	line "wherever you can!"
 	done

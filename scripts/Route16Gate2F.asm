@@ -41,8 +41,8 @@ Route16GateUpstairsText_Place:
 	callba RestoreAfterPhoto
 	jp TextScriptEnd
 .caption
-	text "On voit le Centre"
-	line "Commercial!"
+	text "It's Celadon"
+	line "Dept.Store!"
 	prompt
 	db "@"
 

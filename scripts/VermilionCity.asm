@@ -206,8 +206,8 @@ VermilionCityText_SSAnneStatusHint:
 	jp TextScriptEnd
 
 .caption
-	text "Même d'ici on peut"
-	line "le voir!"
+	text "It can even be"
+	line "seen from here!"
 	prompt
 	db "@"
 
