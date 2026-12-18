@@ -241,7 +241,7 @@ ShinyDVConvert:	;'a' holds the default value
 .next7
 	cp PAL_PINKMON
 	jr nz, .next8
-	ld a, PAL_CYANMON
+	ld a, PAL_YELLOWMON
 	jr .endConvert
 .next8
 	cp PAL_YELLOWMON
@@ -251,7 +251,7 @@ ShinyDVConvert:	;'a' holds the default value
 .next9
 	cp PAL_GREYMON
 	jr nz, .next10
-	ld a, PAL_MEWMON
+	ld a, PAL_PINKMON
 	jr .endConvert
 .next10
 	cp PAL_VIOLETTEMON
